@@ -1,12 +1,12 @@
 {
-  "runId": "49722612461",
+  "runId": "49838842135",
   "runAttempt": 1,
-  "finishedAt": "2026-12-16T04:59:33.257Z",
+  "finishedAt": "2026-12-16T15:54:43.830Z",
   "success": true,
-  "postedSomething": true,
-  "sentCount": 2,
+  "postedSomething": false,
+  "sentCount": 0,
   "totalFetched": 113,
-  "dedupedCount": 100,
+  "dedupedCount": 101,
   "freshCount": 2,
   "excludedFreshCount": 0,
   "tags": [
