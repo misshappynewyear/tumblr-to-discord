@@ -1,13 +1,13 @@
 {
-  "runId": "53167152551",
+  "runId": "53209338040",
   "runAttempt": 1,
-  "finishedAt": "2027-01-01T16:37:59.117Z",
+  "finishedAt": "2027-01-01T22:27:57.009Z",
   "success": true,
   "postedSomething": false,
   "sentCount": 0,
   "totalFetched": 113,
   "dedupedCount": 102,
-  "freshCount": 1,
+  "freshCount": 0,
   "excludedFreshCount": 0,
   "tags": [
     "zonami",
